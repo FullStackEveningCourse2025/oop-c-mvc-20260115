@@ -1,0 +1,28 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model IEnumerable<string>
+
+<h1>Colours</h1>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Color Name</th>
+            <th>Color Sample</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var color in Model)
+        {
+            <tr>
+                <td>@color</td>
+                <td style="background-color:@color; width:100px;">&nbsp;</td>
+            </tr>
+        }
+    </tbody>
+
+
